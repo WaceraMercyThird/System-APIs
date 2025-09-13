@@ -1,0 +1,35 @@
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\appsettings.json
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Banking System.staticwebassets.endpoints.json
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Banking System.exe
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Banking System.deps.json
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Banking System.runtimeconfig.json
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Banking System.dll
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Banking System.pdb
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\HP\source\repos\Banking System\Banking System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.AssemblyInfo.cs
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\scopedcss\bundle\Banking System.styles.css
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking .6FF17348.Up2Date
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.dll
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\refint\Banking System.dll
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.pdb
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\Banking System.genruntimeconfig.cache
+C:\Users\HP\source\repos\Banking System\Banking System\obj\Debug\net8.0\ref\Banking System.dll
